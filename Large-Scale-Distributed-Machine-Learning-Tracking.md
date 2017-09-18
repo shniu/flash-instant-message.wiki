@@ -10,6 +10,12 @@ Include:
 > 6. 特征工程
 > 7. 模型调优
 
+### Python 基础
+
+- [multiple dispatch](https://github.com/mrocklin/multipledispatch/)
+
+A relatively sane approach to multiple dispatch in Python.一个比较好玩的库，用来做python下的方法多态；[这里](http://www.artima.com/weblogs/viewpost.jsp?thread=101605)有对multiple dispatch的说明；
+
 ### Numpy
 
 - [From python to numpy](http://www.labri.fr/perso/nrougier/from-python-to-numpy/)
@@ -22,5 +28,7 @@ Include:
 
 100道numpy的练习题
 
-- 
+- [Numpy 简要教程](http://www.jianshu.com/p/57e3c0a92f3a)
+
+对Numpy比较浅显的介绍，更多是关于API的使用，不讲原理
 
