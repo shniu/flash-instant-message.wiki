@@ -16,6 +16,8 @@ Include:
 
 A relatively sane approach to multiple dispatch in Python.一个比较好玩的库，用来做python下的方法多态；[这里](http://www.artima.com/weblogs/viewpost.jsp?thread=101605)有对multiple dispatch的说明；
 
+- [python-3-patterns-idioms-test](http://python-3-patterns-idioms-test.readthedocs.io/en/latest/Part1.html)
+
 ### Numpy
 
 - [From python to numpy](http://www.labri.fr/perso/nrougier/from-python-to-numpy/)
