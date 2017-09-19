@@ -23,6 +23,8 @@ A relatively sane approach to multiple dispatch in Python.一个比较好玩的�
 python函数式编程的入门ppt，讲的很清楚，包括python下函数式编程如何做，filter，map，reduce，便函数，柯里化，itertools里的函数等
 Functional style = apply transformation and actions and compositions
 
+- [python的好资源-fullstaskpython](https://www.fullstackpython.com/)
+
 ### Numpy
 
 - [From python to numpy](http://www.labri.fr/perso/nrougier/from-python-to-numpy/)
