@@ -18,6 +18,10 @@ A relatively sane approach to multiple dispatch in Python.一个比较好玩的�
 
 - [python-3-patterns-idioms-test](http://python-3-patterns-idioms-test.readthedocs.io/en/latest/Part1.html)
 
+- [函数式编程简介](http://kachayev.github.io/talks/uapycon2012/index.html#/1)
+
+python函数式编程的入门ppt，讲的很清楚，包括python下函数式编程如何做，filter，map，reduce，便函数，柯里化，itertools里的函数等
+
 ### Numpy
 
 - [From python to numpy](http://www.labri.fr/perso/nrougier/from-python-to-numpy/)
