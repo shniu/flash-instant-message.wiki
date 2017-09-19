@@ -34,3 +34,10 @@ A relatively sane approach to multiple dispatch in Python.一个比较好玩的�
 
 对Numpy比较浅显的介绍，更多是关于API的使用，不讲原理
 
+### DataShape
+
+可以看作是Numpy的扩展
+
+- [DataShape](http://datashape.readthedocs.io/en/latest/overview.html)
+
+
