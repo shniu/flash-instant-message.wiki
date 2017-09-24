@@ -25,6 +25,18 @@ Functional style = apply transformation and actions and compositions
 
 - [python的好资源-fullstaskpython](https://www.fullstackpython.com/)
 
+- python中的并行处理
+
+[python 官网关于并行处理的库](https://docs.python.org/3.5/library/concurrent.futures.html)
+
+[Scalable COncurrent Operations in Python - SCOOP](http://scoop.readthedocs.io/en/0.7/)
+
+[A simplified parallel computing model for Python. DECO automatically parallelizes Python programs, and requires minimal modifications to existing serial programs](https://github.com/alex-sherman/deco)
+
+[Magic decorator syntax for asynchronous code in Python 2.7](https://github.com/madisonmay/Tomorrow)
+
+[Lightweight in-process concurrent programming](https://github.com/python-greenlet/greenlet)
+
 ### Numpy
 
 - [From python to numpy](http://www.labri.fr/perso/nrougier/from-python-to-numpy/)
@@ -46,5 +58,4 @@ Functional style = apply transformation and actions and compositions
 可以看作是Numpy的扩展
 
 - [DataShape](http://datashape.readthedocs.io/en/latest/overview.html)
-
 
