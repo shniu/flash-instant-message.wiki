@@ -59,3 +59,21 @@ Functional style = apply transformation and actions and compositions
 
 - [DataShape](http://datashape.readthedocs.io/en/latest/overview.html)
 
+### Dask
+
+Dask: Parallel Computing in Python
+
+* [Dask的全面介绍](http://matthewrocklin.com/slides/strata-london-2017.html#/)
+* [Dask learn blog](http://jcrist.github.io/blog.html)
+    * Dask and Scikit-Learn -- Putting it all together
+    * Introducing Dask-SearchCV
+    * Dask and Scikit-Learn -- Data Parallelism
+    * Dask and Scikit-Learn -- Model Parallelism
+* [Talks about dask](http://jcrist.github.io/pages/talks.html)
+* [Functional Standard Library](http://matthewrocklin.com/slides/baypiggies-dec-2014/slides.slides.html#/)
+* [Functional Performance with Core Data Structures](http://matthewrocklin.com/slides/baypiggies-dec-2014/performance.slides.html#/)
+* [Streaming Analytics with toolz](http://matthewrocklin.com/slides/baypiggies-dec-2014/streaming.slides.html#/)
+* [dask Parallel Computing with Dask](https://github.com/shniu/dask-pydata-dc-2016/blob/master/Parallel%20Computing%20with%20Dask.ipynb)
+* [pytoolz](https://toolz.readthedocs.io/en/latest/)
+* [cytoolz](https://github.com/pytoolz/cytoolz)
+* [talks about dask Flexible Parallelism](http://jcrist.github.io/talks/harvard_cs207_talk/slides.html#/4/7)
