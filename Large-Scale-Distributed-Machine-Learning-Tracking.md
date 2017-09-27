@@ -82,3 +82,5 @@ Dask: Parallel Computing in Python
 
 * [Using pandas and scikit-learn together can be a bit clunky. For complex preprocessing, the scikit-learn Pipeline conveniently chains together transformers. But, it will convert your DataFrame to a numpy array. In this talk, we will walk through pandas DataFrames, scikit-learn preprocessing and Pipelines, and how to use custom transformers to stay in pandas land.](https://www.youtube.com/watch?v=BFaadIqWlAg)
 
+* [pandas-pipelines-custom-transformers](https://github.com/jem1031/pandas-pipelines-custom-transformers/blob/master/slides.pdf)
+
